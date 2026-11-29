@@ -1,0 +1,6 @@
+{
+  "build_version": "13.1.2",
+  "galera": "26.4.29",
+  "build_date": "2026-11-23",
+  "status": "tested"
+}
